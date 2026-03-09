@@ -225,3 +225,7 @@ Cleaner. Reusable. Testable.
 ## 📄 License
 
 MIT License © 2026 Yesu Balan
+
+## 📚 Documentation
+
+https://jesus-balan.github.io/smart_api_executor
