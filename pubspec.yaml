@@ -1,0 +1,16 @@
+name: smart_api_executor
+description: A lightweight API lifecycle executor for Dart and Flutter applications. Simplifies loading, success, failure and no-internet handling.
+version: 0.1.0
+
+homepage: https://github.com/Jesus-balan/Packages/tree/main/smart_api_executor
+repository: https://github.com/Jesus-balan/Packages
+issue_tracker: https://github.com/Jesus-balan/Packages/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies: {}
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0

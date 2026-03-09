@@ -1,0 +1,86 @@
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>smart_api_executor</title>
+  <meta charset="UTF-8">
+  <style>
+    body{
+      font-family: Arial;
+      margin:40px;
+      background:#f8f9fb;
+      color:#333;
+    }
+
+    h1{
+      color:#0d6efd;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      margin-top:20px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    code{
+      background:#eee;
+      padding:4px 6px;
+      border-radius:4px;
+    }
+
+    pre{
+      background:#111;
+      color:#fff;
+      padding:15px;
+      border-radius:8px;
+      overflow:auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>smart_api_executor</h1>
+<p>Lightweight API execution utility for Dart & Flutter.</p>
+
+<div class="card">
+<h2>Installation</h2>
+
+<pre>
+dependencies:
+  smart_api_executor: ^0.1.0
+</pre>
+
+</div>
+
+<div class="card">
+<h2>Example</h2>
+
+<pre>
+final result = await ApiExecutor.execute(
+  action: () => api.getUsers(),
+);
+
+if(result.status == ApiStatus.success){
+  print(result.data);
+}
+</pre>
+
+</div>
+
+<div class="card">
+<h2>Features</h2>
+
+<ul>
+<li>Standardized API execution</li>
+<li>Retry support</li>
+<li>Timeout handling</li>
+<li>No internet detection</li>
+<li>Works with BLoC, Riverpod, Provider</li>
+</ul>
+
+</div>
+
+</body>
+</html>
